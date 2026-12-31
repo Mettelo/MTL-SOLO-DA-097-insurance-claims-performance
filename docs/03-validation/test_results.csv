@@ -1,0 +1,6 @@
+test_id,check,expected,actual,status,evidence,action
+T1,"Unique product/category/year; no firm-level data.","Pass","","NOT_RUN","",""
+T2,"Percent stored as fraction consistently; claims cost/premium may exceed 100%, not automatically invalid.","Pass","","NOT_RUN","",""
+T3,"No suppressed value treated as zero; comparability notes present.","Pass","","NOT_RUN","",""
+T4,"Changes are percentage points not percentage changes; five spot checks.","Pass","","NOT_RUN","",""
+T5,"No direct consumer rankings or legal conclusions.","Pass","","NOT_RUN","",""
