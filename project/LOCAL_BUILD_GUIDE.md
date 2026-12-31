@@ -1,18 +1,13 @@
-# Local build guide
+# Working approach
 
-## Choose your workflow
+You may use any suitable analytical or reporting tools, including Excel, Power BI, Tableau, SQL, Python, R, Google Sheets, or a combination. A dashboard is not mandatory if an analytical report communicates the required evidence clearly. No specific language, software licence, dashboard layout or file format is prescribed. The submitted analytical work must be editable or reproducible with the chosen tools; a screenshot alone is not sufficient.
 
-- Excel: Data > Get Data > From Text/CSV, JSON or Workbook. For semicolon CSV set delimiter; for JSON expand list/record in Power Query. Save original data separately and add calculated columns/pivots on new sheets. LibreOffice works for CSV; use Python to flatten JSON if needed.
-- Python: install Python 3, then optionally `python -m pip install pandas openpyxl matplotlib`. Place your notebook/script in analysis/ and use relative paths. Export CSV with headers and without row index. No cloud credential needed.
-- SQL: import a clean CSV into a local engine (DuckDB/SQLite); retain import steps, SQL file and exported results.
+The [project brief](PROJECT_BRIEF.md) specifies the problem; the [data guide](../data/DOWNLOAD_GUIDE.md) identifies source files and access routes. Prepare the data at the scope and grain in the brief, document decisions and validate the critical measures against the source. Choose how to implement the analysis and communicate the results.
 
-## Exact project workflow
-1. Download both official workbooks. In Excel inspect worksheet names and metric definition; select product-level aggregate, not firm-level sheet. Preserve labels, distinguish All vs stand-alone vs add-on; never sum overlapping categories.
-2. Use same-year source published data; if latest release explicitly restates 2024 use that and document instead of mixing revisions. Convert percentages stored as text by dividing number by 100; numeric Excel percentage cells are already fractions.
-3. Join exact product/category across years, document non-comparable or renamed labels. Create pp differences and adverse flags; missing metrics do not count as favourable or adverse. Compare using published aggregates only.
+## Project-specific requirements
+1. Compare claims acceptance and complaint rates across matched 2024/2025 product categories. Express rate changes in percentage points, using the published aggregate values.
+2. Identify categories with lower acceptance or higher complaints, with context from claim frequency, average payout and claims-cost-to-premium ratio where published.
+3. Identify suppressed, interval, missing and non-comparable product/metric observations and explain how these affect selection. Do not aggregate overlapping product categories or average firms into market rates.
+4. Prioritise up to three categories with credible adverse signals, distinguish multiple signals from single-metric concerns, and state the evidence needed for a product governance review.
 
-**Scope**: FCA 2025 value measures workbook, aggregate product-level data; 2024 vs 2025 where comparable, no firm rankings or consumer advice.
-
-**Illustrative calculation:** Acceptance 92% to 88% = −4 percentage points; not −4% relative change.
-
-**Output contract:** [analysis specification](ANALYSIS_SPECIFICATION.md) and [deliverables](DELIVERABLES.md). Export exact required CSVs, not just screenshots. Record excluded rows, preserve source and rerun workflow.
+Use the [deliverable requirements](DELIVERABLES.md) and [acceptance criteria](ACCEPTANCE_CRITERIA.md) to verify your work before submission. The repository folders and templates are optional organisational aids.

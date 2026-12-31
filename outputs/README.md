@@ -1,3 +1,3 @@
-# Outputs
+# Decision product and recommendation (optional folder)
 
-Follow [exact output contract](../project/DELIVERABLES.md). Required: summary.csv (`product,distribution_category,acceptance_2024,acceptance_2025,acceptance_change_pp,complaints_2024,complaints_2025,complaints_change_pp,claims_frequency_2025,avg_payout_2025,claims_cost_premium_ratio_2025,adverse_signal_count,review_reason`), `outputs/comparability_log.csv`, `outputs/governance_priority.csv`, data_quality.csv, quality_log.csv, report.pdf or report.md. Three charts: Matched product claims acceptance change (pp); 2025 acceptance vs claims complaint rate (labels and coverage note); Average payout/context for review candidates (GBP; unavailable labelled). Supporting CSVs have exact schemas and coverage; no empty placeholder result tables except genuinely zero exceptions.
+Place your stakeholder-facing dashboard/report/presentation and recommendation here, or link to their accessible location. Provide reviewable evidence and exports as necessary. Follow [deliverables](../project/DELIVERABLES.md); the optional template files illustrate possible evidence tables, not mandatory separate exports.

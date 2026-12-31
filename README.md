@@ -1,108 +1,83 @@
 # General Insurance Claims Performance
 
-**Project:** MTL-SOLO-DA-097 · **Solo** · Insurance · claims / risk analyst · **Level:** beginner–intermediate · **Estimated effort:** 6–9 hours
+**Project:** MTL-SOLO-DA-097 · **Solo project**  
+**Career focus:** Insurance analyst / claims analyst · **Stakeholder:** Product Governance Manager
 
-## 1. The problem you will solve
-You are a solo analyst reporting to the **Product Governance Manager** in a simulated commission using real published data.
+## Business context and problem statement
 
-A product governance manager can review three UK general-insurance product groups. Headline claim acceptance is not sufficient: product mix, complaints, payouts and reporting coverage affect interpretation. Build a comparable market-level 2024/2025 triage list rather than ranking individual insurers or advising customers.
+A general-insurance governance team is reviewing product-level claims performance. It has market statistics but no comparative summary of acceptance rates, complaints, claims frequency and payouts across two reporting years. A decline in claims acceptance could justify investigation, but product mix and reporting suppression mean that headline comparisons alone are insufficient.
 
-**Decision and success outcome:** Create a candidate list of matched product/category groups where acceptance fell or complaints rose (numeric comparable observations). Rank by number of adverse signals (0–2), then largest acceptance decline and complaints increase; report missing indicators separately. Choose up to three, show frequency/payout and claims-cost context where published. If fewer than three comparable adverse cases, report fewer or justified monitoring-only candidates.
+## Your assignment
 
-**Scope:** FCA 2025 value measures workbook, aggregate product-level data; 2024 vs 2025 where comparable, no firm rankings or consumer advice.
+Identify up to three comparable UK general-insurance product categories that warrant further claims governance investigation, using the published FCA market-level value measures. Explain which observed signals justify review and what additional evidence would be necessary to reach a stronger conclusion.
 
-## 2. Get your data before analysis
+**Scope:** FCA 2024 and 2025 general insurance value measures; published product-level aggregates only, comparable product/distribution-category combinations. No individual firm ranking, consumer advice or conclusions about regulatory compliance/fair value.
 
+## Data and resources
 
-## Exact input files
+**Data availability:** The official source is identified; the exact downloaded payload is still pending validation by Mettelo. Use the approved data pack once available or the specified official download if accessible. If neither opens, report the issue before starting.
 
-| Local filename | Official source |
+| Save as | Download / source |
 |---|---|
 | `fca_gi_value_measures_2025.xlsx` | [Open/download](https://www.fca.org.uk/publication/data/gi-value-measures-data-2025.xlsx) |
 | `fca_gi_value_measures_2024.xlsx` | [Open/download](https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx) |
 
-**Publisher page:** [Source and documentation](https://www.fca.org.uk/data/general-insurance-value-measures-data-2025)
+Download both FCA workbooks and locate aggregate product tables. Required measures: claims acceptance, complaints as a proportion of claims, claims frequency, average payout, claims cost as a proportion of premium where published, product and distribution/category labels. Use restated historic values from the later release only if explicitly comparable and document the version. Refer to suppression and coverage notes.
 
-**Fallback:** [Publisher or documented alternative](https://www.fca.org.uk/data/general-insurance-value-measures-data)
+**Publisher:** [Source and documentation](https://www.fca.org.uk/data/general-insurance-value-measures-data-2025) · **Alternative access:** [Publisher or documented alternative](https://www.fca.org.uk/data/general-insurance-value-measures-data). [Detailed download guide](data/DOWNLOAD_GUIDE.md) · [Source/access status](data/ACCESS_VERIFICATION.md).
 
-**Expected size/scope:** Two XLSX releases (2024 and 2025), aggregate product worksheets only; no large claims-level records.
+**Attribution and handling:** FCA published numeric data; cite FCA, publication and legal terms https://www.fca.org.uk/legal; preserve source attribution, do not redistribute third-party content or FCA logos; link original if rights unclear. Keep restricted or large original inputs outside the delivery repository; provide source links or an approved accessible data path instead.
 
-Download both direct XLSX files, or publication page > Download GI value measures 2025 (XLSX). Open workbook and locate aggregate product data (not firm-level); read metric definitions and suppression notes. 2024 values may be included; if absent use the [2024 publication](https://www.fca.org.uk/data/general-insurance-value-measures-data-2024) and its workbook, matching exact product and distribution category definitions.
+## Analytical requirements
 
-**Required data fields:** product, distribution/add-on/stand-alone category as published, year, claims frequency, claims acceptance rate, average claims payout GBP, claims complaints as % of claims, claims costs as % of premiums when published.
+Your approach is your decision. Your work must address the following questions and evidence requirements:
 
-**Licence and attribution:** FCA published numeric data; cite FCA, publication and legal terms https://www.fca.org.uk/legal; preserve source attribution, do not redistribute third-party content or FCA logos; link original if rights unclear.
+1. Compare claims acceptance and complaint rates across matched 2024/2025 product categories. Express rate changes in percentage points, using the published aggregate values.
+2. Identify categories with lower acceptance or higher complaints, with context from claim frequency, average payout and claims-cost-to-premium ratio where published.
+3. Identify suppressed, interval, missing and non-comparable product/metric observations and explain how these affect selection. Do not aggregate overlapping product categories or average firms into market rates.
+4. Prioritise up to three categories with credible adverse signals, distinguish multiple signals from single-metric concerns, and state the evidence needed for a product governance review.
 
-**Data readiness (31 December 2026):** SOURCE ROUTE IDENTIFIED — original payload has not been downloaded or opened in this workspace. Before participant release, Mettelo should validate the download/import and optionally upload a fixed source pack.
+## Tools and approach
 
+You may use any suitable analytical or reporting tools, including Excel, Power BI, Tableau, SQL, Python, R, Google Sheets, or a combination. A dashboard is not mandatory if an analytical report communicates the required evidence clearly. No specific language, software licence, dashboard layout or file format is prescribed. The submitted analytical work must be editable or reproducible with the chosen tools; a screenshot alone is not sufficient.
 
+## Expected deliverables
 
+### Deliverable 1 — Comparable claims measures analysis
+- A reusable matched product/category comparison showing both-year acceptance and complaint rates, percentage-point changes, relevant 2025 payout, frequency and cost-to-premium context, and a comparability/coverage record. Include the original source labels and missing/suppressed values.
+- Document how the releases were aligned, how percentages were interpreted and which products could not be compared.
 
-Follow [exact download and access guide](data/DOWNLOAD_GUIDE.md) and [data access verification](data/ACCESS_VERIFICATION.md). Open approved files, inspect five source rows/cells, record provenance and source fields, then start analysis. Do not use an unapproved substitute. 
+Acceptable format: an editable workbook, SQL project, notebook/script, BI model, or equivalent working analysis with accessible supporting data or source references.
 
-## 3. Business questions
-Q1. Which matched product categories saw acceptance fall and by how many pp?
+### Deliverable 2 — Insurance claims performance review
+- A claims performance review report or dashboard showing acceptance changes, complaints versus acceptance, and contextual claim metrics for the shortlisted products. Provide the actual figures, period and reported market coverage where available.
+- Explain the reasons for review, separating observed changes from assumptions about conduct or insurance value.
 
-Q2. Which categories show high or increasing complaint rates?
+Acceptable format: dashboard, analytical report or presentation, with supporting figures/tables and an accessible export or preview if the authoring platform requires a licence or login.
 
-Q3. How do frequency and payout contextualise priority groups?
+### Deliverable 3 — Product governance review shortlist
+- A governance review shortlist of up to three supported product categories. For each, show actual adverse indicator movement, contextual metrics, further data or business-mix questions, accountable review owner and proposed follow-up action.
 
-Q4. Which suppressed, range or unmatched data limit a comparison?
+Acceptable format: concise action brief, written recommendations or a clearly labelled recommendation section within Deliverable 2. The three outcomes must be identifiable; they need not be three separate files.
 
-Q5. Which three groups merit governance review and what information should be requested?
+## Acceptance criteria
 
-## 4. How to complete it
-1. Download both official workbooks. In Excel inspect worksheet names and metric definition; select product-level aggregate, not firm-level sheet. Preserve labels, distinguish All vs stand-alone vs add-on; never sum overlapping categories.
-2. Use same-year source published data; if latest release explicitly restates 2024 use that and document instead of mixing revisions. Convert percentages stored as text by dividing number by 100; numeric Excel percentage cells are already fractions.
-3. Join exact product/category across years, document non-comparable or renamed labels. Create pp differences and adverse flags; missing metrics do not count as favourable or adverse. Compare using published aggregates only.
+The project is complete when all three outcomes are present and the following evidence can be reviewed:
 
-Illustrative example (fictional numbers): Acceptance 92% to 88% = −4 percentage points; not −4% relative change.
+- Inputs are FCA product aggregates at consistent product/category/year grain; overlapping or mismatched categories are not counted together.
+- Reported ranges, suppressed figures and absent observations are not treated as zero or replaced with invented point estimates; comparable cases and limitations are clear.
+- Percentage-point changes and metric units reproduce the published inputs; no inappropriate firm-level averaging or unsupported interpretation of ratios.
+- Each chosen product group has documented evidence and a practical investigative action. No individual insurer ranking, consumer recommendation or determination of compliance/fair value is made.
+- The chosen approach is reproducible or auditable from accessible working files and sources; key figures in the decision product match the analysis. Record representative independent source checks and material limitations in a location the reviewer can identify.
+- The submission is accessible to authorised Mettelo reviewers, and no unauthorised personal/restricted material or fabricated result is included.
 
-Tools: Excel/Power Query, Python or SQL; one reproducible approach is sufficient. Power BI optional. [Detailed analysis/output specification](project/ANALYSIS_SPECIFICATION.md) and [local build guide](project/LOCAL_BUILD_GUIDE.md).
+## How to submit
 
-## 5. Deliverables
-| ID | Required files | Specific acceptance evidence |
-|---|---|---|
-| D1 | `docs/01-discovery/requirements.md`, `data/metadata/SOURCE_MANIFEST.md`, `data/source_manifest.csv` | Stakeholder, decision, Q1–Q5, scope/field mapping; filenames, source/version, retrieval date, size/hash, row counts, five source checks and licence/portal access. |
-| D2 | Editable `analysis/analysis.xlsx`, `analysis/analysis.ipynb` or `analysis/analysis.sql`; `data/processed/clean_data.csv`; `docs/02-implementation/method_log.md` | Reproducible from approved source, grain one published aggregate product/category × year; all filters/formulas/exclusion logic documented. |
-| D3 | `outputs/summary.csv`, `outputs/comparability_log.csv`, `outputs/governance_priority.csv`, `outputs/data_quality.csv`, `outputs/quality_log.csv`, `outputs/report.pdf` or `outputs/report.md` | Exactly specified headers/rows and all five questions answered quantitatively. Three required visuals (below) and source/period/units/denominators labelled. |
-| D4 | `docs/03-validation/test_results.csv`, `docs/03-validation/source_spot_checks.csv` | T1–T5 expected, actual, evidence, pass/fail/blocked and disposition; ≥5 independent checks, no unresolved material issue. |
-| D5 | `docs/04-handover/recommendation.md` | Apply stated prioritisation rule; actual value, comparator, linked evidence, owner, next step, due date or timeframe, follow-up metric and limitation for each proposed review. |
-| D6 | `submission/FINAL_SUBMISSION.md`, `CONTRIBUTIONS.md` | Assigned delivery repository under Mettelo, exact final commit SHA/tag, artifact links, source/AI disclosure and repeatability instructions. |
+1. Accept the Mettelo GitHub organisation invitation. Open your assigned delivery repository under [Mettelo](https://github.com/orgs/Mettelo/repositories), or create a **private repository owned by Mettelo** if you have permission. Recommended name: `MTL-SOLO-DA-097-<github-username>`. Use the assigned name if provided. If you cannot select Mettelo as owner, request provisioning rather than using a personal namespace.
+2. Complete the analysis in your delivery repository, not in this master challenge. Organise your work so a reviewer can locate the three deliverables, source references, calculations and evidence. The provided folders and CSV headers are optional starting points, not a requirement to create separate files for every check.
+3. Include a clear README in your delivery repository with the problem, tools used, source and version/access details, how to reproduce or inspect the analysis, links to the three deliverables, and any limitations or external/AI assistance. Commit your authored work; do not commit restricted or personal source data. Tag the final commit `v1.0-mettelo-submission`.
+4. Submit the repository URL, tag and final commit SHA through the designated Mettelo submission channel; ensure Mettelo reviewers can access all necessary materials. See [submission guide](submission/SUBMISSION_GUIDE.md).
 
-### Exact CSV outputs
+---
 
-| Path | Columns in order | Grain/required coverage |
-|---|---|---|
-| `data/processed/clean_data.csv` | `product,distribution_category,year,claims_frequency,acceptance_rate,average_payout_gbp,complaints_rate,claims_cost_premium_ratio,coverage_note` | one published aggregate product/category × year |
-| `outputs/summary.csv` | `product,distribution_category,acceptance_2024,acceptance_2025,acceptance_change_pp,complaints_2024,complaints_2025,complaints_change_pp,claims_frequency_2025,avg_payout_2025,claims_cost_premium_ratio_2025,adverse_signal_count,review_reason` | one row per matched comparable product/category, null unavailable metrics |
-| `outputs/comparability_log.csv` | `product,distribution_category,year,metric,source_value,issue,treatment` | Every suppressed, range, noncomparable, unmatched or renamed product/metric used or excluded. |
-| `outputs/governance_priority.csv` | `product,distribution_category,review_rank,adverse_signal_count,acceptance_change_pp,complaints_change_pp,payout_context,coverage_note,evidence_request` | Up to three priorities or documented monitoring-only candidates. |
-| `outputs/data_quality.csv` | `check_id,input_count,retained_count,excluded_count,missing_count,reason,unit` | One row per meaningful filter or quality check; don't add overlapping counts. |
-| `outputs/quality_log.csv` | `check_id,issue,affected_rows,action,evidence` | One row per material issue or empty header if none. |
-| `docs/03-validation/source_spot_checks.csv` | `check_id,source_file,source_locator,metric,expected,actual,status,evidence` | At least five independent checks. |
-
-Use blank CSV cells for not available, not zero. Record units: percentages as proportions unless header says pct/pp; `*_pp` is percentage-point number, `*_pct` is percentage number. Do not round before calculation; display in suitable units, with rounding noted.
-
-### Decision pack
-- One-page decision summary, followed by methods, data quality and limitations (2–4 pages total or equivalent Markdown).
-- Chart 1: Matched product claims acceptance change (pp).
-- Chart 2: 2025 acceptance vs claims complaint rate (labels and coverage note).
-- Chart 3: Average payout/context for review candidates (GBP; unavailable labelled).
-- Each conclusion links to a relevant table/chart and numerical result, with scope/denominator.
-- Provide editable source, not screenshot-only. Supporting tables must be exports of the analysis or traceable calculations.
-
-## 6. Acceptance criteria
-- T1: All records product aggregate (not firm level), unique product/category/year; no overlapping All and add-on categories treated as additive.
-- T2: Acceptance and complaints represented as 0–1 where published; percentage-point changes=(new−old)×100; cost/premium can exceed 1, frequency interpreted per metadata.
-- T3: Suppressed, intervals, blanks and incomparable labels remain null and logged; no mean of firm rates; use comparable product-category level only.
-- T4: Five source cells across years, checks for both pp metrics within 0.01 pp (or source rounding); candidate adverse signal count and order reproducible.
-- T5: Recommended products supported by valid comparison, context and next evidence; no determination of fair value or consumer guidance.
-
-Use [full acceptance criteria](project/ACCEPTANCE_CRITERIA.md), [assessment rubric](project/ASSESSMENT_RUBRIC.md) and validation log. Data ready, all D1–D6, correct checks, traceability and own Mettelo delivery repository are mandatory. Material errors block sign-off.
-
-## 7. Submit your work
-Create/use your assigned **private repository under the Mettelo GitHub organisation** (recommended naming pattern `MTL-SOLO-DA-097-<github-username>`, unless assigned another name). Never commit your solution to this master challenge. Accept invitation, select owner Mettelo, upload authored files, commit and tag `v1.0-mettelo-submission`. If organisation permission is missing, request provisioning. Submit exact URL, tag and final SHA using the designated Mettelo submission channel. Full [submission guide](submission/SUBMISSION_GUIDE.md) and [final submission template](submission/FINAL_SUBMISSION.md).
-
-## 8. Project navigation
-[Getting started](project/GETTING_STARTED.md) · [Project brief](project/PROJECT_BRIEF.md) · [Data download](data/DOWNLOAD_GUIDE.md) · [Analysis specification](project/ANALYSIS_SPECIFICATION.md) · [Deliverables](project/DELIVERABLES.md) · [Acceptance](project/ACCEPTANCE_CRITERIA.md) · [Submission](submission/SUBMISSION_GUIDE.md)
+[Project brief](project/PROJECT_BRIEF.md) · [Deliverables](project/DELIVERABLES.md) · [Assessment rubric](project/ASSESSMENT_RUBRIC.md) · [Data access](data/DOWNLOAD_GUIDE.md) · [Submission guide](submission/SUBMISSION_GUIDE.md)

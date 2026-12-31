@@ -1,35 +1,23 @@
 # Deliverables — General Insurance Claims Performance
 
-## Mandatory acquisition gate
-Before analysis, complete D1 and actual input inspection. Do not submit a screenshot-only project or fabricate results.
+Deliver the following three business outcomes. Use any suitable tools; deliverables can be combined in one accessible working product where clearly identified. No fixed report length, visual count, software or set of administrative CSV files is mandated.
 
-| ID | Required files | Specific acceptance evidence |
-|---|---|---|
-| D1 | `docs/01-discovery/requirements.md`, `data/metadata/SOURCE_MANIFEST.md`, `data/source_manifest.csv` | Stakeholder, decision, Q1–Q5, scope/field mapping; filenames, source/version, retrieval date, size/hash, row counts, five source checks and licence/portal access. |
-| D2 | Editable `analysis/analysis.xlsx`, `analysis/analysis.ipynb` or `analysis/analysis.sql`; `data/processed/clean_data.csv`; `docs/02-implementation/method_log.md` | Reproducible from approved source, grain one published aggregate product/category × year; all filters/formulas/exclusion logic documented. |
-| D3 | `outputs/summary.csv`, `outputs/comparability_log.csv`, `outputs/governance_priority.csv`, `outputs/data_quality.csv`, `outputs/quality_log.csv`, `outputs/report.pdf` or `outputs/report.md` | Exactly specified headers/rows and all five questions answered quantitatively. Three required visuals (below) and source/period/units/denominators labelled. |
-| D4 | `docs/03-validation/test_results.csv`, `docs/03-validation/source_spot_checks.csv` | T1–T5 expected, actual, evidence, pass/fail/blocked and disposition; ≥5 independent checks, no unresolved material issue. |
-| D5 | `docs/04-handover/recommendation.md` | Apply stated prioritisation rule; actual value, comparator, linked evidence, owner, next step, due date or timeframe, follow-up metric and limitation for each proposed review. |
-| D6 | `submission/FINAL_SUBMISSION.md`, `CONTRIBUTIONS.md` | Assigned delivery repository under Mettelo, exact final commit SHA/tag, artifact links, source/AI disclosure and repeatability instructions. |
+### Deliverable 1 — Comparable claims measures analysis
+- A reusable matched product/category comparison showing both-year acceptance and complaint rates, percentage-point changes, relevant 2025 payout, frequency and cost-to-premium context, and a comparability/coverage record. Include the original source labels and missing/suppressed values.
+- Document how the releases were aligned, how percentages were interpreted and which products could not be compared.
 
-### Exact CSV outputs
+Acceptable format: an editable workbook, SQL project, notebook/script, BI model, or equivalent working analysis with accessible supporting data or source references.
 
-| Path | Columns in order | Grain/required coverage |
-|---|---|---|
-| `data/processed/clean_data.csv` | `product,distribution_category,year,claims_frequency,acceptance_rate,average_payout_gbp,complaints_rate,claims_cost_premium_ratio,coverage_note` | one published aggregate product/category × year |
-| `outputs/summary.csv` | `product,distribution_category,acceptance_2024,acceptance_2025,acceptance_change_pp,complaints_2024,complaints_2025,complaints_change_pp,claims_frequency_2025,avg_payout_2025,claims_cost_premium_ratio_2025,adverse_signal_count,review_reason` | one row per matched comparable product/category, null unavailable metrics |
-| `outputs/comparability_log.csv` | `product,distribution_category,year,metric,source_value,issue,treatment` | Every suppressed, range, noncomparable, unmatched or renamed product/metric used or excluded. |
-| `outputs/governance_priority.csv` | `product,distribution_category,review_rank,adverse_signal_count,acceptance_change_pp,complaints_change_pp,payout_context,coverage_note,evidence_request` | Up to three priorities or documented monitoring-only candidates. |
-| `outputs/data_quality.csv` | `check_id,input_count,retained_count,excluded_count,missing_count,reason,unit` | One row per meaningful filter or quality check; don't add overlapping counts. |
-| `outputs/quality_log.csv` | `check_id,issue,affected_rows,action,evidence` | One row per material issue or empty header if none. |
-| `docs/03-validation/source_spot_checks.csv` | `check_id,source_file,source_locator,metric,expected,actual,status,evidence` | At least five independent checks. |
+### Deliverable 2 — Insurance claims performance review
+- A claims performance review report or dashboard showing acceptance changes, complaints versus acceptance, and contextual claim metrics for the shortlisted products. Provide the actual figures, period and reported market coverage where available.
+- Explain the reasons for review, separating observed changes from assumptions about conduct or insurance value.
 
-Use blank CSV cells for not available, not zero. Record units: percentages as proportions unless header says pct/pp; `*_pp` is percentage-point number, `*_pct` is percentage number. Do not round before calculation; display in suitable units, with rounding noted.
+Acceptable format: dashboard, analytical report or presentation, with supporting figures/tables and an accessible export or preview if the authoring platform requires a licence or login.
 
-### Decision pack
-- One-page decision summary, followed by methods, data quality and limitations (2–4 pages total or equivalent Markdown).
-- Chart 1: Matched product claims acceptance change (pp).
-- Chart 2: 2025 acceptance vs claims complaint rate (labels and coverage note).
-- Chart 3: Average payout/context for review candidates (GBP; unavailable labelled).
-- Each conclusion links to a relevant table/chart and numerical result, with scope/denominator.
-- Provide editable source, not screenshot-only. Supporting tables must be exports of the analysis or traceable calculations.
+### Deliverable 3 — Product governance review shortlist
+- A governance review shortlist of up to three supported product categories. For each, show actual adverse indicator movement, contextual metrics, further data or business-mix questions, accountable review owner and proposed follow-up action.
+
+Acceptable format: concise action brief, written recommendations or a clearly labelled recommendation section within Deliverable 2. The three outcomes must be identifiable; they need not be three separate files.
+
+## Supporting evidence
+Include source identity and version, preparation decisions, formulas or logic, checks and limitations somewhere in the working analysis or accompanying documentation. A source register, quality log, exported evidence tables and templates are available to use if helpful, but a separate file for each is not compulsory. Submit a working repository README with links to the deliverables.
