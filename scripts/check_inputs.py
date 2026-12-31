@@ -2,7 +2,7 @@
 import csv, json, sys, zipfile
 from pathlib import Path
 RAW = Path(__file__).resolve().parents[1] / "data" / "raw"
-EXPECTED = ["fca_gi_value_measures_2025.xlsx"]
+EXPECTED = ["fca_gi_value_measures_2025.xlsx","fca_gi_value_measures_2024.xlsx"]
 REQUIRED = []
 PROJECT = 97
 errors = []

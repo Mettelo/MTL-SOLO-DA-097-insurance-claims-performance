@@ -1,5 +1,5 @@
 # Handover
 
-Present the decision: Select three product-level review priorities and explain what further evidence is required.
+Create recommendation.md here. Apply the project rule: Create a candidate list of matched product/category groups where acceptance fell or complaints rose (numeric comparable observations). Rank by number of adverse signals (0–2), then largest acceptance decline and complaints increase; report missing indicators separately. Choose up to three, show frequency/payout and claims-cost context where published. If fewer than three comparable adverse cases, report fewer or justified monitoring-only candidates.
 
-Include one-page executive summary, 2–3 evidence-based actions, owners, timeframes, follow-up KPI and data limitations. Explain how a successor reruns analysis.
+Each action gives actual result, denominator, comparator, linked chart/table, review owner, next step, time horizon, follow-up metric and evidence limitation. Do not invent findings or improvement targets.

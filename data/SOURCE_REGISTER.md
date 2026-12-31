@@ -22,3 +22,5 @@ Open direct XLSX, or publication page > Download GI value measures 2025 (XLSX). 
 
 
 Publisher source page checked 31 December 2026. Direct URLs are published links or documented API queries; file payload/availability must still be smoke-tested by owner. No representation of full binary verification is made. Fallback is for the same source/cohort, not interchangeable data.
+
+Additional prior-year workbook: [2024 FCA workbook](https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx). Use the same approved source definitions and record actual vintage.

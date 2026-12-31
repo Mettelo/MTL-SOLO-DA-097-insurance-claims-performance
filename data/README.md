@@ -22,3 +22,4 @@ Open direct XLSX, or publication page > Download GI value measures 2025 (XLSX). 
 
 
 Never edit the original files. Process a separate copy in data/processed. Record actual download date, source revision, row counts, SHA-256 where possible and any transformations in [source manifest](source_manifest.csv).
+Additional prior-year workbook: [2024 FCA workbook](https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx). Use the same approved source definitions and record actual vintage.

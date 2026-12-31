@@ -1,6 +1,6 @@
 test_id,check,expected,actual,status,evidence,action
-T1,"Unique product/category/year; no firm-level data.","Pass","","NOT_RUN","",""
-T2,"Percent stored as fraction consistently; claims cost/premium may exceed 100%, not automatically invalid.","Pass","","NOT_RUN","",""
-T3,"No suppressed value treated as zero; comparability notes present.","Pass","","NOT_RUN","",""
-T4,"Changes are percentage points not percentage changes; five spot checks.","Pass","","NOT_RUN","",""
-T5,"No direct consumer rankings or legal conclusions.","Pass","","NOT_RUN","",""
+T1,"All records product aggregate (not firm level), unique product/category/year; no overlapping All and add-on categories treated as additive.","All records product aggregate (not firm level), unique product/category/year; no overlapping All and add-on categories treated as additive.","","NOT_RUN","",""
+T2,"Acceptance and complaints represented as 0–1 where published; percentage-point changes=(new−old)×100; cost/premium can exceed 1, frequency interpreted per metadata.","Acceptance and complaints represented as 0–1 where published; percentage-point changes=(new−old)×100; cost/premium can exceed 1, frequency interpreted per metadata.","","NOT_RUN","",""
+T3,"Suppressed, intervals, blanks and incomparable labels remain null and logged; no mean of firm rates; use comparable product-category level only.","Suppressed, intervals, blanks and incomparable labels remain null and logged; no mean of firm rates; use comparable product-category level only.","","NOT_RUN","",""
+T4,"Five source cells across years, checks for both pp metrics within 0.01 pp (or source rounding); candidate adverse signal count and order reproducible.","Five source cells across years, checks for both pp metrics within 0.01 pp (or source rounding); candidate adverse signal count and order reproducible.","","NOT_RUN","",""
+T5,"Recommended products supported by valid comparison, context and next evidence; no determination of fair value or consumer guidance.","Recommended products supported by valid comparison, context and next evidence; no determination of fair value or consumer guidance.","","NOT_RUN","",""

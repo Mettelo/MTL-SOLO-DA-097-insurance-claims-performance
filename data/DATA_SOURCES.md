@@ -22,3 +22,5 @@ Open direct XLSX, or publication page > Download GI value measures 2025 (XLSX). 
 
 
 **Analytical grain:** one published aggregate product/category × year. Use only data in the scoped cohort; do not substitute unrelated datasets.
+
+Additional prior-year workbook: [2024 FCA workbook](https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx). Use the same approved source definitions and record actual vintage.

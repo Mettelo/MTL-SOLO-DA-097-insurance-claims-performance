@@ -1,13 +1,3 @@
 # Validation
 
-Complete test_results.csv and add five manual source spot checks with source row, calculation, expected and actual. Record all issues in outputs/quality_log.csv.
-
-T1 — Unique product/category/year; no firm-level data.
-
-T2 — Percent stored as fraction consistently; claims cost/premium may exceed 100%, not automatically invalid.
-
-T3 — No suppressed value treated as zero; comparability notes present.
-
-T4 — Changes are percentage points not percentage changes; five spot checks.
-
-T5 — No direct consumer rankings or legal conclusions.
+Run T1–T5 using [acceptance criteria](../../project/ACCEPTANCE_CRITERIA.md); record expected and actual, evidence, pass/fail/blocked and disposition. Add at least five checks to source_spot_checks.csv. Keep data_quality.csv and quality_log.csv in outputs. No material issue may be silently accepted.

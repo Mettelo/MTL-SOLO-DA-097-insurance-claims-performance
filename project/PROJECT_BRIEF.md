@@ -1,30 +1,32 @@
 # Project brief — General Insurance Claims Performance
 
-Commissioner: Product Governance Manager. An insurance governance manager needs to identify general insurance products whose claim outcomes deserve investigation, using published market-level value measures instead of unreliable firm league tables.
+## Commission and problem
+**Your role:** Insurance · claims / risk analyst. You are the solo analyst reporting to the **Product Governance Manager** in a simulated commission using authentic published data.
 
-## Decision
-Select three product-level review priorities and explain what further evidence is required.
+A product governance manager can review three UK general-insurance product groups. Headline claim acceptance is not sufficient: product mix, complaints, payouts and reporting coverage affect interpretation. Build a comparable market-level 2024/2025 triage list rather than ranking individual insurers or advising customers.
 
-## Scope and boundaries
+## Decision and outcome
+Create a candidate list of matched product/category groups where acceptance fell or complaints rose (numeric comparable observations). Rank by number of adverse signals (0–2), then largest acceptance decline and complaints increase; report missing indicators separately. Choose up to three, show frequency/payout and claims-cost context where published. If fewer than three comparable adverse cases, report fewer or justified monitoring-only candidates.
+
+## In scope
 FCA 2025 value measures workbook, aggregate product-level data; 2024 vs 2025 where comparable, no firm rankings or consumer advice.
 
-## Requirements
-Q1 — Which comparable products saw acceptance fall?
+Out of scope: work requiring team members, paid services or production infrastructure, unapproved data substitution, fabricated outcomes, and unsupported causal or individual-level conclusions. The dataset represents the specified published source, not a real engagement with its publisher.
 
-Q2 — Where are complaint rates high or worsening?
+## Required business questions
+Q1. Which matched product categories saw acceptance fall and by how many pp?
 
-Q3 — What do payouts and claim frequency add?
+Q2. Which categories show high or increasing complaint rates?
 
-Q4 — Which metrics are suppressed or non-comparable?
+Q3. How do frequency and payout contextualise priority groups?
 
-Q5 — Which products should governance review?
+Q4. Which suppressed, range or unmatched data limit a comparison?
 
-## Required method
-1. Use market/product aggregate sheet; retain source labels and convert percentages consistently; treat suppressed/blank/range values as unavailable, not zero.
-2. Match products and distribution categories across years; exclude duplicate totals and dissimilar categories from comparison.
-3. Calculate changes in acceptance and complaints in percentage points; use source aggregate metrics directly, not unweighted means across firms.
-4. Identify review candidates with worsening acceptance or higher complaints relative to comparable products; note payout, claims frequency and ratio context.
-5. Provide three triage priorities and further evidence needed (mix, volumes, claims handling); avoid fair-value/legal conclusions from a single measure.
+Q5. Which three groups merit governance review and what information should be requested?
 
-## Acceptance
-See [criteria](ACCEPTANCE_CRITERIA.md) and [deliverables](DELIVERABLES.md).
+## How to work
+1. Download both official workbooks. In Excel inspect worksheet names and metric definition; select product-level aggregate, not firm-level sheet. Preserve labels, distinguish All vs stand-alone vs add-on; never sum overlapping categories.
+2. Use same-year source published data; if latest release explicitly restates 2024 use that and document instead of mixing revisions. Convert percentages stored as text by dividing number by 100; numeric Excel percentage cells are already fractions.
+3. Join exact product/category across years, document non-comparable or renamed labels. Create pp differences and adverse flags; missing metrics do not count as favourable or adverse. Compare using published aggregates only.
+
+See [calculation and output specification](ANALYSIS_SPECIFICATION.md), [deliverables](DELIVERABLES.md), [acceptance criteria](ACCEPTANCE_CRITERIA.md) and [data download guide](../data/DOWNLOAD_GUIDE.md).

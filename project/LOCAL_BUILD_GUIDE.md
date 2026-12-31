@@ -7,18 +7,12 @@
 - SQL: import a clean CSV into a local engine (DuckDB/SQLite); retain import steps, SQL file and exported results.
 
 ## Exact project workflow
-1. Use market/product aggregate sheet; retain source labels and convert percentages consistently; treat suppressed/blank/range values as unavailable, not zero.
-2. Match products and distribution categories across years; exclude duplicate totals and dissimilar categories from comparison.
-3. Calculate changes in acceptance and complaints in percentage points; use source aggregate metrics directly, not unweighted means across firms.
-4. Identify review candidates with worsening acceptance or higher complaints relative to comparable products; note payout, claims frequency and ratio context.
-5. Provide three triage priorities and further evidence needed (mix, volumes, claims handling); avoid fair-value/legal conclusions from a single measure.
+1. Download both official workbooks. In Excel inspect worksheet names and metric definition; select product-level aggregate, not firm-level sheet. Preserve labels, distinguish All vs stand-alone vs add-on; never sum overlapping categories.
+2. Use same-year source published data; if latest release explicitly restates 2024 use that and document instead of mixing revisions. Convert percentages stored as text by dividing number by 100; numeric Excel percentage cells are already fractions.
+3. Join exact product/category across years, document non-comparable or renamed labels. Create pp differences and adverse flags; missing metrics do not count as favourable or adverse. Compare using published aggregates only.
 
+**Scope**: FCA 2025 value measures workbook, aggregate product-level data; 2024 vs 2025 where comparable, no firm rankings or consumer advice.
 
+**Illustrative calculation:** Acceptance 92% to 88% = −4 percentage points; not −4% relative change.
 
-**Expected cleaned grain:** one published aggregate product/category × year. **Columns:** `product,distribution_category,year,claims_frequency,acceptance_rate,average_payout_gbp,complaints_rate,claims_cost_premium_ratio,coverage_note`. Save to `data/processed/clean_data.csv`.
-
-**Output columns:** `product,distribution_category,acceptance_2024,acceptance_2025,acceptance_change_pp,complaints_2025,complaints_change_pp,avg_payout_2025,claims_cost_premium_ratio_2025,review_reason`. Save to `outputs/summary.csv`.
-
-**Worked example — not source data:** Acceptance 92% to 88% = −4 percentage points; not −4% relative change.
-
-Use source documentation for definitions. Do not quietly drop rows: record exclusions and reasons. Avoid putting raw external data into your public repository unless redistribution is permitted.
+**Output contract:** [analysis specification](ANALYSIS_SPECIFICATION.md) and [deliverables](DELIVERABLES.md). Export exact required CSVs, not just screenshots. Record excluded rows, preserve source and rerun workflow.
