@@ -17,10 +17,12 @@ Identify up to three comparable UK general-insurance product categories that war
 
 **Data availability:** The official source is identified; the exact downloaded payload is still pending validation by Mettelo. Use the approved data pack once available or the specified official download if accessible. If neither opens, report the issue before starting.
 
+**How to download:** Use the direct binary file links below; if they open a preview or error page, open the [publisher's download page](https://www.fca.org.uk/data/general-insurance-value-measures-data-2025) and select the named download button. Right-click and choose **Save link as…** if needed.
+
 | Save as | Download / source |
 |---|---|
-| `fca_gi_value_measures_2025.xlsx` | [Open/download](https://www.fca.org.uk/publication/data/gi-value-measures-data-2025.xlsx) |
-| `fca_gi_value_measures_2024.xlsx` | [Open/download](https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx) |
+| `fca_gi_value_measures_2025.xlsx` | [Save file / open](https://www.fca.org.uk/publication/data/gi-value-measures-data-2025.xlsx) |
+| `fca_gi_value_measures_2024.xlsx` | [Save file / open](https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx) |
 
 Download both FCA workbooks and locate aggregate product tables. Required measures: claims acceptance, complaints as a proportion of claims, claims frequency, average payout, claims cost as a proportion of premium where published, product and distribution/category labels. Use restated historic values from the later release only if explicitly comparable and document the version. Refer to suppression and coverage notes.
 

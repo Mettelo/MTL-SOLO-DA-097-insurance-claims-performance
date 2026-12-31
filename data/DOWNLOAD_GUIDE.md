@@ -4,8 +4,8 @@
 
 | Local filename | Official source |
 |---|---|
-| `fca_gi_value_measures_2025.xlsx` | [Open/download](https://www.fca.org.uk/publication/data/gi-value-measures-data-2025.xlsx) |
-| `fca_gi_value_measures_2024.xlsx` | [Open/download](https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx) |
+| `fca_gi_value_measures_2025.xlsx` | [Save file / open](https://www.fca.org.uk/publication/data/gi-value-measures-data-2025.xlsx) |
+| `fca_gi_value_measures_2024.xlsx` | [Save file / open](https://www.fca.org.uk/publication/data/gi-value-measures-data-2024.xlsx) |
 
 **Publisher page:** [Source and documentation](https://www.fca.org.uk/data/general-insurance-value-measures-data-2025)
 
@@ -28,3 +28,9 @@ Download both FCA workbooks and locate aggregate product tables. Required measur
 If Mettelo publishes an approved pack, use that fixed version. If the official route fails and no pack is available, report the project ID, filename and error before beginning. Do not use an unrelated dataset.
 
 Open the file to confirm it contains the expected fields and scope rather than an error page. Record source/version, retrieval date, relevant field mapping and limitations in the analysis or accompanying documentation. Preserve original inputs; do not commit sensitive or restricted files. Use any suitable tool.
+
+## Download the actual file
+
+On the [2025 release](https://www.fca.org.uk/data/general-insurance-value-measures-data-2025), select **Download GI value measures 2025 (XLSX)**. On the [2024 release](https://www.fca.org.uk/data/general-insurance-value-measures-data-2024), select **Download GI value measures 2024 (XLSX)**.
+
+Alternatively, right-click the direct file link and select **Save link as…**. If a browser preview or error is displayed, use the named publisher download button. Ensure the saved file is a real Excel workbook, not HTML with a renamed extension. These are publisher-listed download URLs; byte-level validation remains pending.
